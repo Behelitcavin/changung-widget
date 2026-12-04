@@ -1,51 +1,34 @@
-# 창궁 데스크톱 위젯 / 槍弓デスクトップウィジェット / YARIYUMI Desktop Widget
+# 창궁 데스크톱 위젯 / 槍弓デスクトップウィジェット / YARIYUMI Desktop Widget
+
+## 1.6.1 · 크리스마스 / クリスマス / Christmas
+
+![랜서와 아쳐의 크리스마스 코트 / クリスマスコート姿の槍弓 / Lancer and Archer in their Christmas coats](christmas-pair.webp)
+
+[Windows ZIP](https://github.com/Behelitcavin/changung-widget/releases/download/v1.6.1/ChangungWidget-1.6.1-win.zip) · [사용법 / 使い方 / Guide](https://changung-widget-20261111.sulino.chatgpt.site/)
 
 ## 한국어
 
-- **새 의상 두 벌**: 외형 상점에 아쳐 신관복과 랜서 진베이를 각각 30P로 추가했어요. 기존 머리 설정과 모션을 유지하며, 진베이 점프 장면의 흰 티 잔상도 정리했어요.
+랜서는 빨간 목도리를 두른 초록 코트, 아쳐는 아이보리색 테두리를 댄 붉은 산타 코트를 입어요. 외형 상점에서 각각 무료로 골라 입힐 수 있고, 크리스마스가 지나도 옷장에 남아요.
 
-- **아쳐의 오미쿠지**: 우클릭 → 신년 소원 · 오미쿠지에서 하루 한 번 2P로 뽑아요. 같은 날 다시 읽기는 무료예요. 점괘 풀이와 작업에 쓸 수 있는 구체적인 조언이 함께 나와요.
+선물 리본을 매는 아쳐와 주머니에서 귤을 꺼내는 랜서를 만나 보세요. 두 사람을 함께 갈아입히면 트리 꼭대기의 별과 장갑을 두고 투닥거리는 대화도 들을 수 있어요. 우클릭 → 동작 보기 → 크리스마스 대화를 누르면 바로 들을 수 있어요.
 
-- **소원을 담는 오마모리**: 처음 10P로 소원을 160자까지 적고, 이후 문구는 무료로 수정해요. 소원 달성도 기록할 수 있으며, 보관·달성 상태와 친밀도에 따라 관련 대화가 나와요.
-
-- **로컬 저장과 세 언어**: 소원·점괘·포인트를 함께 저장하고, 저장 실패 시 기록과 포인트를 되돌려요. 한국어·일본어·영어와 별도의 대사 언어 설정을 지원해요.
-
-1.5.0 이상: 우클릭 → 업데이트 → 지금 업데이트. 수동 설치는 기존 앱을 종료하고 ZIP 전체를 푼 뒤 ChangungWidget.exe를 실행하세요. 기존 기록·설정은 이어서 사용합니다.
+위젯 1.5.0 이상에서는 우클릭 → 업데이트 → 지금 업데이트를 눌러 주세요.
 
 ## 日本語
 
-- **新しい衣装を2着追加**: 衣装ショップにアーチャーの神職装束とランサーの甚平を各30Pで追加しました。髪型設定と既存の動きを引き継ぎ、ジャンプ時に白いシャツが残る箇所も修正しました。
+ランサーには緑のコートと赤いマフラー、アーチャーにはアイボリーの縁取りが入った深紅のサンタコート。衣装ショップでそれぞれ無料で選べます。クリスマスが過ぎても、いつでも着替えられます。
 
-- **アーチャーのおみくじ**: 右クリック → 新年の願い・おみくじから、1日1回2Pで引けます。当日の読み直しは無料です。運勢の解説と、作業に役立つ具体的な助言が出ます。
+贈り物のリボンを結ぶアーチャーに、ポケットからみかんを取り出すランサー。ふたりとも着替えると、ツリーのてっぺんの星や手袋をめぐる掛け合いも楽しめます。右クリックの「しぐさを見る」→「クリスマスの掛け合い」からも聞けます。
 
-- **願いを込めるお守り**: 最初に10Pで160文字までの願いを書き、その後は無料で書き直せます。願いがかなったことも記録でき、保管・達成の状態と親密度に応じた会話が登場します。
-
-- **PCに保存・3言語対応**: 願い・おみくじ・ポイントを一緒に保存し、保存に失敗した場合は記録とポイントを元に戻します。韓国語・日本語・英語と、セリフだけの言語設定に対応しています。
-
-1.5.0以降: 右クリック → アップデート → 今すぐ更新。手動の場合は旧版を終了し、ZIPをすべて展開してChangungWidget.exeを起動してください。既存の記録と設定は引き継がれます。
+1.5.0以降はウィジェットを右クリックし、「アップデート」→「今すぐ更新」を選んでください。
 
 ## English
 
-- **Two new outfits**: Archer’s shrine priest robes and Lancer’s jinbei are available in the outfit shop for 30P each. Existing hairstyles and motions are preserved, including a fix for white-shirt remnants during Lancer’s jump.
+Lancer wraps a red scarf around his green winter coat. Archer wears a deep red Santa coat with ivory trim. Both outfits are free in the outfit shop and yours to wear all year.
 
-- **Archer’s omikuji**: Right-click → New Year wishes & omikuji to draw once a day for 2P. Rereading that day’s result is free. Each reading includes an interpretation and concrete advice for creative work.
+Archer has a ribbon to tie. Lancer has a tangerine in his pocket. Dress them both for Christmas to hear what happens with the star on the tree and a pair of gloves. To hear a scene on demand, right-click and choose Play an animation → Christmas banter.
 
-- **An omamori for your wish**: Write a wish of up to 160 characters for 10P the first time; later edits are free. Mark it fulfilled when it comes true. Related dialogue responds to its saved or fulfilled state and familiarity.
-
-- **Local records and three languages**: Wishes, fortunes and points save together and roll back together if saving fails. Korean, Japanese and English are supported, with a separate dialogue-language setting.
-
-From 1.5.0: right-click → Updates → Update now. For a manual update, quit the old app, extract the entire ZIP and launch ChangungWidget.exe. Existing records and settings carry over.
-
-[Download & guide](https://changung-widget-20261111.sulino.chatgpt.site/)
-
-
-**[1.6.0 ZIP 다운로드 / ダウンロード / Download](https://github.com/Behelitcavin/changung-widget/releases/tag/v1.6.0)**
-
-배포 사이트와 GitHub에서 1.6.0를 받을 수 있습니다. 앱의 새 버전 알림도 1.6.0로 갱신했습니다.
-
-配布サイトとGitHubから1.6.0をダウンロードできます。アプリの新バージョン通知も1.6.0に更新しました。
-
-Version 1.6.0 is available from the download site and GitHub. The app's update feed now points to 1.6.0.
+In version 1.5.0 or later, right-click the widget and choose Updates → Update now.
 
 **[인간의 땀방울의 값어치를 깎아먹는 것이 아닌, 인간의 땀방울이 더욱 빛나게 하는 AI를 위해]**
 
@@ -53,7 +36,7 @@ Version 1.6.0 is available from the download site and GitHub. The app's update f
 
 [로봇님 잘그려]로 끝나지 않는, 인간의 창작에 실질적인 도움이 되는 AI와 그들과의 상생을 탐구합니다.
 
-**[공유 페이지 · 설치 및 사용법](https://changung-widget-20261111.sulino.chatgpt.site/)** · **[1.6.0 패치노트와 이전 버전](CHANGELOG.md)**
+**[공유 페이지 · 설치 및 사용법](https://changung-widget-20261111.sulino.chatgpt.site/)** · **[1.6.1 패치노트와 이전 버전](CHANGELOG.md)**
 
 ![실제 위젯 미리보기. 왼쪽은 랜서, 오른쪽은 아쳐 / 左にランサー、右にアーチャー / Lancer on the left, Archer on the right](https://github.com/user-attachments/assets/3d7a9fc1-9041-4dec-977e-432083fd36c5)
 
@@ -84,7 +67,7 @@ Codex의 도움을 받아 제작했습니다. 위젯 속 캐릭터 해석과 대
 
 「ロボットさんしゅごい♥」で終わらず、人の創作を実際に支えるAIと、そうしたAIとの共生を探求します。
 
-**[配布ページ・使い方](https://changung-widget-20261111.sulino.chatgpt.site/?lang=ja)** · **[1.6.0の更新履歴と以前のバージョン](CHANGELOG.md)**
+**[配布ページ・使い方](https://changung-widget-20261111.sulino.chatgpt.site/?lang=ja)** · **[1.6.1の更新履歴と以前のバージョン](CHANGELOG.md)**
 
 1.5.4ではセリフの数よりキャラクター解釈を優先し、日常・作業・タッチ反応・小物・ルーンの助言を見直しました。アーチャーの落ち着いた言い切りと皮肉、ランサーの飄々とした口調と貫禄を保ち、韓・日・英の表現を整えています。短い日常会話を3つ追加し、髪を上げたアーチャーが横を向く際の顔・眼鏡のずれも修正しました。
 
@@ -106,7 +89,7 @@ YARIYUMI is a fan-made Windows desktop companion featuring Lancer and Archer. Ke
 
 We explore AI that offers practical support for human creativity, and ways to work alongside it beyond simply asking a robot to draw for us.
 
-**[Download site and installation guide](https://changung-widget-20261111.sulino.chatgpt.site/?lang=en)** · **[1.6.0 changelog and older versions](CHANGELOG.md)**
+**[Download site and installation guide](https://changung-widget-20261111.sulino.chatgpt.site/?lang=en)** · **[1.6.1 changelog and older versions](CHANGELOG.md)**
 
 Version 1.5.4 focuses on character fidelity across everyday, work, touch, prop and rune dialogue. Archer keeps his measured statements and dry retorts, while Lancer retains his seasoned, easy manner. Korean, Japanese and English wording has been aligned. Three short conversations were added, and Archer's face and glasses now stay aligned when he turns his head with his hair swept up.
 
